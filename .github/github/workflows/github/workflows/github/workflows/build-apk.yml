@@ -1,4 +1,4 @@
-name: Build Long Arms VR APK
+name: 
 
 on:
   workflow_dispatch:
